@@ -1,118 +1,28 @@
-<!DOCTYPE html>
-<html lang="en" dir="ltr">
-  <head>
-    <meta charset="utf-8">
-    <script src="app.js" charset="utf-8"></script>
-    <link rel="stylesheet" href="style.css">
-    <title>Snake Tutorial</title>
-  </head>
-  <body>
+<!doctype html>
+<html lang="fi" dir="ltr">
+    <head>
+        <meta charset="utf-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <script src="app.js" charset="utf-8"></script>
+        <link rel="stylesheet" href="style.css" />
+        <title>Nokia 3310 - Matopeli</title>
+    </head>
+    <body>
+        <h1>MATOPELI</h1>
+        <div class="level-display">Taso: <span id="level">1</span></div>
+        <div class="score-container">
+            <div class="score">Pisteet: <span>0</span></div>
+            <div class="high-score">Ennätys: <span>0</span></div>
+        </div>
 
-    <button class='start'>Start/Restart</button>
-    <div class='score'>Score:<span>0</span></div>
+        <button class="start">Aloita / Uudelleen</button>
+        <button class="pause">Tauko</button>
 
-    <div class='grid'>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-      <div></div>
-    </div>
+        <div class="grid"></div>
 
-  </body>
+        <div class="controls-info">
+            Ohjaus: Nuolinäppäimet tai WASD<br>
+            🍎 Punainen = 1 piste | 🟡 Kultainen = 3 pistettä | 🟣 Myrkyllinen = -1 piste
+        </div>
+    </body>
 </html>
